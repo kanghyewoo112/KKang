@@ -93,6 +93,12 @@
 
   root.innerHTML = head + warn + hero + intro + menu + tips + hist + around + visit + src + tags;
   }
+  // 한국어 고정 페이지가 있으면 검색엔진에 대표 주소로 알림
+  if (d0 && ((window.STATIC_PAGES || {}).ko || []).indexOf(d0.id) !== -1) {
+    var c = document.createElement('link');
+    c.rel = 'canonical'; c.href = new URL('ko/' + d0.id + '.html', location.href).href;
+    document.head.appendChild(c);
+  }
   I18N.onChange(build);
   build();
 })();

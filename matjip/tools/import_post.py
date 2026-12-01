@@ -25,6 +25,7 @@ import copy
 import io
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -371,6 +372,8 @@ def main():
     if added:
         save_data(js, data)
         print(f"data.js 에 {len(added)}곳 반영: {', '.join(added)} (전체 {len(data)}곳)")
+        if (a.site / "tools" / "build_pages.py").exists():
+            subprocess.run([sys.executable, str(a.site / "tools" / "build_pages.py")], check=True)
     elif not a.dry_run:
         print("바뀐 것이 없어요.")
 

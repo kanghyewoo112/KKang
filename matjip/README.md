@@ -39,6 +39,14 @@ python3 import_post.py <폴더> --dry-run                     # 읽은 내용만
 - `{확인}` 으로 표시된 항목은 상세 페이지에 빨간 '확인 필요'로 보입니다. 직접 확인한 뒤 `data.js` 에서 고치세요.
 - 필요: python3, beautifulsoup4, pillow, playwright(chromium), 글꼴 Noto Sans CJK KR
 
+## 고정 HTML 페이지 (한국어·영어)
+`data.js` 나 `data_i18n.js` 를 고친 뒤에는 아래를 실행하고 바뀐 파일을 함께 커밋합니다. (`import_post.py` 는 자동 실행)
+
+```
+python3 tools/build_pages.py
+```
+영어 번역이 나중에 추가되면 다시 실행해야 영어 페이지가 생깁니다.
+
 ## 구성
 - `index.html` 목록 / `r.html`+`r.js` 상세 / `style.css` 디자인 / `app.js` 검색·필터·정렬 / `data.js` 데이터 / `img/` 이미지 / `tools/import_post.py` 가져오기 도구
 

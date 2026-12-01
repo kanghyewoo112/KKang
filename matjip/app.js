@@ -108,7 +108,9 @@
     var d = I18N.loc(d0);
     var mapUrl = 'https://map.naver.com/p/search/' + encodeURIComponent(d.address || d.name);
     var src = esc(d.program) + (d.episode ? ' · ' + esc(d.episode) : '') + (d.date ? ' (' + esc(d.date) + ')' : '');
-    var detail = d0.id ? 'r.html?id=' + encodeURIComponent(d.id) : '';
+    // 한국어·영어는 고정 페이지로, 그 밖의 언어와 아직 생성 전인 글은 r.html 로 연결
+    var lg = I18N.get(), made = (window.STATIC_PAGES || {})[lg] || [];
+    var detail = !d0.id ? '' : made.indexOf(d0.id) !== -1 ? lg + '/' + encodeURIComponent(d0.id) + '.html' : 'r.html?id=' + encodeURIComponent(d0.id);
     var thumb = d.img && d.img.thumb
       ? '<a class="thumb" href="' + detail + '" tabindex="-1" aria-hidden="true"><img src="' + esc(d.img.thumb) +
         '" width="480" height="480" alt="" loading="lazy"></a>'
