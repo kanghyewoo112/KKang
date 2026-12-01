@@ -104,7 +104,7 @@
     if (lang === 'ko' || !tr || !d) return d;
     var r = tr.r[d.id] || {}, o = {}, dish = tr.dish || {};
     Object.keys(d).forEach(function(k){ o[k] = d[k]; });
-    ['name','program','episode','title','pill','heroText','note','menuWhat','intro','tips','hist','around'].forEach(function(k){
+    ['name','program','episode','title','pill','heroText','note','menuWhat','intro','tips','hist','around','aroundNote'].forEach(function(k){
       if (r[k] !== undefined) o[k] = r[k];
     });
     o.info = Object.assign({}, d.info || {}, r.info || {});

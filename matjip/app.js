@@ -14,6 +14,7 @@
     ['todayn', /오늘\s*N/, {ko:'오늘N', en:'Today N', ja:'オヌルN', vi:'Today N', id:'Today N'}],
     ['hyunmoo', /전현무계획/, {ko:'전현무계획', en:"Jun Hyun-moo Plan", ja:'チョン・ヒョンム計画', vi:'Kế hoạch Jun Hyun-moo', id:'Rencana Jun Hyun-moo'}],
     ['mibun', /미운\s*우리\s*새끼/, {ko:'미운 우리 새끼', en:'My Little Old Boy', ja:'私の小さな憎いやつ', vi:'My Little Old Boy', id:'My Little Old Boy'}],
+    ['chamgyeon', /전지적\s*참견/, {ko:'전지적 참견 시점', en:'All-Round Interfering View', ja:'全知的おせっかい視点', vi:'Góc nhìn can thiệp toàn tri', id:'Sudut Pandang Serba Ikut Campur'}],
     ['nae', /내고향/, {ko:'6시 내고향', en:'6 O\'Clock My Hometown', ja:'6時 わが故郷', vi:'6 giờ quê hương tôi', id:'Kampung Halamanku Pukul 6'}]
   ];
   // 메뉴 종류: 메뉴 이름과 식당 이름의 키워드로 분류 (여러 종류에 속할 수 있음)
