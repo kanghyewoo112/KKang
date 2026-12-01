@@ -11,5 +11,6 @@
    - 각 줄은 `|` 로 정확히 5칸이어야 한다: `awk -F'|' '!/^===/ && NF!=5' r1.txt`
    - `python3 tools/merge_tr.py <번역 폴더>` 로 data_i18n.js 에 합친다.
 4. 프로그램 필터: app.js 의 PROGS 에 새 프로그램이 없으면 5개 언어 이름과 함께 한 줄 추가한다(없으면 원문 이름으로 표시됨).
-5. 테스트: `python3 -m http.server` 후 Playwright 로 index.html, r.html?id=<새 id> 를 ko/en/ja/vi/id 로 열어(localStorage 'matjip.lang') JS 오류, 가로 넘침, '확인 필요' 문구가 없는지 본다.
-6. 커밋 후 main 에 push.
+5. 고정 페이지 다시 만들기: `python3 tools/build_pages.py` (matjip 폴더에서). 번역을 합치고 필터를 고친 뒤에 실행해야 새 맛집의 영어 페이지가 생긴다. 출력의 한국어·영어 개수가 같은지 확인한다. (2번의 자동 실행은 번역 전이라 이 단계를 대신하지 않는다.)
+6. 테스트: `python3 -m http.server` 후 Playwright 로 index.html, r.html?id=<새 id> 를 ko/en/ja/vi/id 로 열어(localStorage 'matjip.lang') JS 오류, 가로 넘침, '확인 필요' 문구가 없는지 본다.
+7. 커밋 후 main 에 push. 새로 생긴 `ko/`, `en/` 페이지와 `pages.js`, `sitemap.xml`, `index.html` 도 함께 커밋한다.
