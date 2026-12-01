@@ -20,7 +20,7 @@ from urllib.parse import quote
 SITE = Path(__file__).resolve().parent.parent
 BASE = "https://kanghyewoo112.github.io/KKang/matjip/"
 # 애드센스 게시자 ID(예: "ca-pub-1234...")를 넣고 다시 실행하면 생성 페이지에 광고 코드가 들어갑니다.
-ADSENSE_CLIENT = ""
+ADSENSE_CLIENT = "ca-pub-1467743788134339"
 
 T = {
     "ko": dict(site="나만의 맛집 아카이브", back="← 오늘은 어디서 먹지?", aired="{d} 방송", intro="식당 소개",
