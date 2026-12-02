@@ -17,7 +17,8 @@
     ['chamgyeon', /전지적\s*참견/, {ko:'전지적 참견 시점', en:'All-Round Interfering View', ja:'全知的おせっかい視点', vi:'Góc nhìn can thiệp toàn tri', id:'Sudut Pandang Serba Ikut Campur'}],
     ['meokeul', /먹을텐데/, {ko:'성시경 먹을텐데', en:"Sung Si-kyung's Meogeulttende", ja:'ソン・シギョン「食べるのに」', vi:'Meogeulttende của Sung Si-kyung', id:'Meogeulttende Sung Si-kyung'}],
     ['nahon', /나\s*혼자\s*산다/, {ko:'나 혼자 산다', en:'I Live Alone', ja:'私は一人で暮らす', vi:'I Live Alone', id:'I Live Alone'}],
-    ['nae', /내고향/, {ko:'6시 내고향', en:'6 O\'Clock My Hometown', ja:'6時 わが故郷', vi:'6 giờ quê hương tôi', id:'Kampung Halamanku Pukul 6'}]
+    ['choija', /최자로드/, {ko:'최자로드', en:'Choiza Road', ja:'チェジャロード', vi:'Choiza Road', id:'Choiza Road'}],
+  ['nae', /내고향/, {ko:'6시 내고향', en:'6 O\'Clock My Hometown', ja:'6時 わが故郷', vi:'6 giờ quê hương tôi', id:'Kampung Halamanku Pukul 6'}]
   ];
   // 메뉴 종류: 메뉴 이름과 식당 이름의 키워드로 분류 (여러 종류에 속할 수 있음)
   var MENUS = [
