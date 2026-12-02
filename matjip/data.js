@@ -6425,7 +6425,7 @@ window.RESTAURANTS = [
     }
   },
   {
-    "id": "20261202-06",
+    "id": "20261201-96",
     "name": "육개옥",
     "region": "서울",
     "program": "성시경 먹을텐데",
@@ -6515,13 +6515,13 @@ window.RESTAURANTS = [
       "먹을텐데"
     ],
     "img": {
-      "thumb": "img/20261202-06/thumb.jpg",
-      "hero": "img/20261202-06/hero.jpg",
-      "menu": "img/20261202-06/menu.jpg"
+      "thumb": "img/20261201-96/thumb.jpg",
+      "hero": "img/20261201-96/hero.jpg",
+      "menu": "img/20261201-96/menu.jpg"
     }
   },
   {
-    "id": "20261202-05",
+    "id": "20261201-95",
     "name": "약수순대국",
     "region": "서울",
     "program": "성시경 먹을텐데",
@@ -6605,13 +6605,13 @@ window.RESTAURANTS = [
       "중구맛집"
     ],
     "img": {
-      "thumb": "img/20261202-05/thumb.jpg",
-      "hero": "img/20261202-05/hero.jpg",
-      "menu": "img/20261202-05/menu.jpg"
+      "thumb": "img/20261201-95/thumb.jpg",
+      "hero": "img/20261201-95/hero.jpg",
+      "menu": "img/20261201-95/menu.jpg"
     }
   },
   {
-    "id": "20261202-04",
+    "id": "20261201-94",
     "name": "돝고기506",
     "region": "서울",
     "program": "나 혼자 산다",
@@ -6706,13 +6706,13 @@ window.RESTAURANTS = [
       "밥블레스유"
     ],
     "img": {
-      "thumb": "img/20261202-04/thumb.jpg",
-      "hero": "img/20261202-04/hero.jpg",
-      "menu": "img/20261202-04/menu.jpg"
+      "thumb": "img/20261201-94/thumb.jpg",
+      "hero": "img/20261201-94/hero.jpg",
+      "menu": "img/20261201-94/menu.jpg"
     }
   },
   {
-    "id": "20261202-03",
+    "id": "20261201-93",
     "name": "가담",
     "region": "서울",
     "program": "성시경 먹을텐데",
@@ -6808,13 +6808,13 @@ window.RESTAURANTS = [
       "최자로드"
     ],
     "img": {
-      "thumb": "img/20261202-03/thumb.jpg",
-      "hero": "img/20261202-03/hero.jpg",
-      "menu": "img/20261202-03/menu.jpg"
+      "thumb": "img/20261201-93/thumb.jpg",
+      "hero": "img/20261201-93/hero.jpg",
+      "menu": "img/20261201-93/menu.jpg"
     }
   },
   {
-    "id": "20261202-02",
+    "id": "20261201-92",
     "name": "현대순대국",
     "region": "서울",
     "program": "성시경 먹을텐데",
@@ -6899,13 +6899,13 @@ window.RESTAURANTS = [
       "소머리국밥"
     ],
     "img": {
-      "thumb": "img/20261202-02/thumb.jpg",
-      "hero": "img/20261202-02/hero.jpg",
-      "menu": "img/20261202-02/menu.jpg"
+      "thumb": "img/20261201-92/thumb.jpg",
+      "hero": "img/20261201-92/hero.jpg",
+      "menu": "img/20261201-92/menu.jpg"
     }
   },
   {
-    "id": "20261202-01",
+    "id": "20261201-91",
     "name": "진영면옥",
     "region": "서울",
     "program": "성시경 먹을텐데",
@@ -7004,9 +7004,9 @@ window.RESTAURANTS = [
       "수육"
     ],
     "img": {
-      "thumb": "img/20261202-01/thumb.jpg",
-      "hero": "img/20261202-01/hero.jpg",
-      "menu": "img/20261202-01/menu.jpg"
+      "thumb": "img/20261201-91/thumb.jpg",
+      "hero": "img/20261201-91/hero.jpg",
+      "menu": "img/20261201-91/menu.jpg"
     }
   }
 ];
